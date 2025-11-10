@@ -35,7 +35,7 @@
 3. İlgilendiğin haftanın klasörüne giderek notu aç (`haftaX/haftaX.md`) ve yanındaki `.py` dosyalarını çalıştır:
    ```bash
    python hafta3/hafta3.py
-   python hafta4/aziz-uygulama.py
+   python hafta4/hafta4.py
    ```
 4. Kodlarda değişiklik yaparak kendi denemelerini ekle; dilersen yeni dosyaları aynı klasöre bırak.
 
